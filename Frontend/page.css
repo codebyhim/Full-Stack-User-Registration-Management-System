@@ -1,0 +1,26 @@
+fieldset {
+    width: 40%;
+    margin: auto;
+    padding: 20px;
+}
+
+legend {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#inputs {
+    display: grid;
+    grid-template-columns: 40% 55%;
+    justify-content: space-between;
+    row-gap: 8px;
+}
+
+#submit {
+    grid-column-start: 1;
+    grid-column-end: 3;
+    background-color: purple;
+    color: white;
+    border-radius: 10px;    
+}
